@@ -33,6 +33,12 @@ ChurnTel is a full-stack web application that helps telecom companies predict wh
 - 👑 **Admin Panel**: Special access for administrators to manage users and view analytics
 - 📱 **Responsive Design**: Works on desktop and mobile devices
 
+![WhatsApp Image 2025-09-30 at 14 39 27_d2064d1c](https://github.com/user-attachments/assets/f8838d00-f75a-46ed-85e6-c443c87a10c7)
+
+![WhatsApp Image 2025-09-30 at 14 38 02_94923296](https://github.com/user-attachments/assets/3451482c-911c-4312-ac79-8aed17bdf945)
+
+<img width="2561" height="4550" alt="screencapture-localhost-3000-2025-09-30-14_43_48" src="https://github.com/user-attachments/assets/4f8c6060-0b5e-4835-b3a0-014c3a8496c0" />
+
 ## 🏗️ Project Structure
 
 ```
@@ -221,11 +227,5 @@ Common issues and their solutions are documented in the [Troubleshooting Guide](
 
 Guidelines for contributing to the project are available in the [Development Guide](https://github.com/Shiva200505/ChurnTel-Human-in-the-Loop-Enhanced-Churn-Prediction-for-Telecom-Services/wiki/Development-Guide).
 
-## 📄 License
-
-MIT License - see LICENSE file for details.
-
----
-
-Created with ❤️ by [Shiva](https://github.com/Shiva200505)
+Created with by [Shiva](https://github.com/Shiva200505)
 
